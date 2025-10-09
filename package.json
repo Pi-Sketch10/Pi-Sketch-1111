@@ -1,0 +1,12 @@
+{
+  "name": "police-sketch-app",
+  "version": "1.0.0",
+  "description": "A desktop app version of the PI-SKETCH web project",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}
